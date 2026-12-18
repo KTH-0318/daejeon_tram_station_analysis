@@ -6,7 +6,7 @@
 
 스마트시티 문제 해결 프로젝트(교내 전공) · 3인 팀(조장) · 데이터 수집 · 공간 전처리 · 군집 · TOPSIS · 지도 담당
 
-**프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/38983f9aaedb8016a9e6db9b074b70e8)**
+**프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/2-1e683f9aaedb837db41c81a33031ade5)**
 **발표 자료 → [Google Drive](https://drive.google.com/drive/folders/11TRbCkl33ovVytausQjdTL3F5G97raxU)**
 
 ## 핵심 포인트
